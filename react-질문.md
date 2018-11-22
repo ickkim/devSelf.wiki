@@ -11,3 +11,6 @@ The reason getDerivedStateFromProps is static is to discourage <br>
 any side-effects during the render phase. For example, updating or <br>
 using props on the instance. This isn't safe anymore with the upcoming async rendering.<br>
 It is called when a component is created and each time it recieves a new props.
+
+3. JSX로 components의 js 파일을 하나 불러와서 만들어쓰는 것
+
